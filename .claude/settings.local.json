@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun --version)",
+      "WebFetch(domain:www.better-auth.com)",
+      "Bash(curl -sL \"https://www.npmjs.com/package/better-auth\")",
+      "Bash(bun install:*)",
+      "Bash(echo \"EXIT:$?\")"
+    ]
+  }
+}
